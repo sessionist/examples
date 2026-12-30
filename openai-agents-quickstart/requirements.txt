@@ -1,0 +1,6 @@
+openai-agents>=0.30.0
+opentelemetry-instrumentation-genai-openai-agents>=1.4b0,<1.5
+opentelemetry-instrumentation-genai-openai>=1.4b0,<1.5
+opentelemetry-sdk>=1.46.2
+opentelemetry-exporter-otlp-proto-http>=1.46.2
+python-dotenv>=1.2.5

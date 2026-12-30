@@ -1,0 +1,21 @@
+# Key files, in every folder.
+.env
+.env.*
+!.env.example
+
+# Installed packages, caches and build output.
+node_modules
+.venv
+__pycache__
+dist
+*.tsbuildinfo
+
+# What the frameworks write while they run.
+.eve
+.adk
+.next
+.output
+.nitro
+.vercel
+
+.DS_Store
