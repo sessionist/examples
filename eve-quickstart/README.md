@@ -21,7 +21,7 @@ Ask the agent:
 
 ## What gets recorded
 
-Verified 2026-12-06 with eve 1.9.0 and Sessionist 0.2.1. That one question is stored as one session:
+Verified 2026-12-29 with eve 1.9.0 and Sessionist 0.2.2. That one question is stored as one session:
 
 - the agent turn, and the `refund_reviewer` turn inside the same session
 - five model calls, four by the desk agent and one by the reviewer, each with the exact input the model received: messages, system instructions and tool definitions

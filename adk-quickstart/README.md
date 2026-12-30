@@ -24,7 +24,7 @@ Pass your own question as an argument, for example `python main.py "Where is ord
 
 ## What gets recorded
 
-Verified 2026-12-29 with google-adk 2.17.1, google-genai 3.12.0 and Sessionist 0.2.1. That one question is stored as one run, grouped by ADK's session id, with:
+Verified 2026-12-29 with google-adk 2.17.1, google-genai 3.12.0 and Sessionist 0.2.2. That one question is stored as one run, grouped by ADK's session id, with:
 
 - ADK's `invoke_workflow` span around the run, the `support_desk` turn inside it, and the `refund_reviewer` turn beside the tool call that started it
 - four model calls, three by the desk agent and one by the reviewer, each with the exact input the model received: messages, system instructions and tool definitions

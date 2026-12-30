@@ -24,7 +24,7 @@ Pass your own question as an argument, for example `python main.py "Where is ord
 
 ## What gets recorded
 
-Verified 2026-12-11 with anthropic 2.20.0 and Sessionist 0.2.1. That one question is stored as one run:
+Verified 2026-12-29 with anthropic 2.20.0 and Sessionist 0.2.2. That one question is stored as one run:
 
 - the desk agent's tool-runner loop, and the `refund_reviewer` loop nested inside the tool call that started it
 - four model calls, three by the desk agent and one by the reviewer, each with the messages that request sent and the reply it got
